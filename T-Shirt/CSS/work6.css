@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav {
+    background-color: black;
+}
+.navbar-brand {
+    background-color: rgb(214, 255, 56);
+    color: black !important;
+    font-weight: bold;
+    padding: 1em 1.5em;
+}
+.collapse a {
+    color: rgb(214, 255, 56) !important;
+    font-weight: bold;
+}
+#sec2 h1 {
+   font-weight: 900;
+   color: black;
+}
+#sec2 img {
+    transition: all 0.5s ease-in-out;
+}
+#sec2 img:hover {
+    transform: scale(1.1);
+}
+#sec3 button {
+    background-color: black;
+    color: rgb(214, 255, 56);
+    border: 2px solid black;
+    padding: 0.4em 3.5em;
+    margin-top: 3em;
+    margin-bottom: 5em;
+}
+#sec3 button:hover {
+    background-color: rgb(214, 255, 56);
+    color: black;
+}
+.batbox{
+    background-color: rgb(214, 255, 56);
+}
+.battico {
+    width: 5vw;
+}
+#of {
+    font-size: 8em;
+    font-weight: 900;
+}
+.girbox {
+    background-color: rgb(189, 186, 201);
+}
+#sec4 {
+    background-color: rgb(214, 255, 56);
+    color: black;
+}
+#sec4 a {
+    font-size: 1.5em;
+    color: black;
+}

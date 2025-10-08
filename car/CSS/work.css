@@ -1,0 +1,15 @@
+* {
+    font-family: 'Franklin Gothic Medium';
+}
+nav {
+    background-color: rgb(33, 37, 41);
+}
+.offcanvas-body {
+   cursor: pointer;
+}
+#sec2 img:hover {
+ transform: scale(0.9,0.9);
+}
+#last a {
+    text-decoration: none;
+}

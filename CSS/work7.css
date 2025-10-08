@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#sec1 {
+    background-color: black;
+    padding-bottom: 5em;
+}
+
+#logo {
+    background-color: rgb(216, 253, 35);
+    color: black;
+    border: 2px solid rgb(216, 253, 35);
+    font-weight: bold;
+    padding: 0 0.3em;
+}
+
+#re {
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+#let {
+    background-color: rgb(216, 253, 35);
+    border: 2px solid rgb(216, 253, 35);
+}
+
+#let:hover {
+    background-color: black;
+    border: 2px solid rgb(216, 253, 35);
+    color: rgb(216, 253, 35);
+}
+
+#we {
+    font-weight: bold;
+    font-size: 3em;
+}
+
+#de {
+    color: rgb(216, 253, 35);
+    font-size: 3em;
+    font-weight: bold;
+}
+
+#view {
+    background-color: rgb(216, 253, 35);
+    border: 2px solid rgb(216, 253, 35);
+    color: black;
+    padding: 0.3em 1em;
+}
+
+#view:hover {
+    background-color: black;
+    color: rgb(216, 253, 35);
+    border: 2px solid rgb(216, 253, 35);
+}
+
+.box {
+    width: 29rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border-top: 1rem solid white;
+    border-bottom: 1rem solid white;
+    background-image: url(../img/aree-removebg-preview.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 115%;
+    box-shadow: 0 0 1rem white, inset 0 0 1rem white, 0 0 2rem rgb(216, 253, 35), 0 0 2rem rgb(216, 253, 35), 0 0 7rem rgb(216, 253, 35), inset 0 0 4rem rgb(216, 253, 35);
+}
+
+#sec2 {
+    background-color: black;
+    padding-top: 10em;
+}
+
+#abim {
+    background-color: rgb(216, 253, 35);
+    width: 29rem;
+    border-radius: 50%;
+    aspect-ratio: 1;
+    box-shadow: 0 0 1rem white, inset 0 0 1rem white, 0 0 2rem rgb(216, 253, 35), 0 0 2rem rgb(216, 253, 35), 0 0 7rem rgb(216, 253, 35), inset 0 0 4rem rgb(216, 253, 35);
+}
+
+#abm {
+    color: rgb(216, 253, 35);
+    margin-bottom: 1em;
+    font-weight: bold;
+}
+
+.fd {
+    color: white;
+    margin-bottom: 1em;
+}
+
+.fd span {
+    color: rgb(216, 253, 35);
+}
+
+#ema {
+    color: rgb(216, 253, 35);
+}
+
+#hmb {
+    background-color: rgb(216, 253, 35);
+    border: 2px solid rgb(216, 253, 35);
+    color: black;
+    padding: 0.3em 1.5em;
+    margin-top: 2em;
+}
+
+#hmb:hover {
+    background-color: black;
+    color: rgb(216, 253, 35);
+}
+
+#sec3 {
+    background-color: black;
+    padding-top: 10em;
+    padding-bottom: 10em;
+}
+
+#ser {
+    color: rgb(216, 253, 35);
+    font-weight: bold;
+    margin-bottom: 2em;
+}
+
+#sec3 .fa-solid {
+    color: rgb(216, 253, 35);
+    margin-top: 1.5em;
+    margin-bottom: 1em;
+}
+
+#sec3 .sb {
+    background-color: rgb(216, 253, 35);
+    width: 29rem;
+    border-radius: 50%;
+    aspect-ratio: 1.5;
+    box-shadow: 0 0 1rem rgb(216, 253, 35), inset 0 0 1rem rgb(216, 253, 35), 0 0 2rem rgb(216, 253, 35), 0 0 2rem rgb(216, 253, 35), 0 0 7rem rgb(216, 253, 35), inset 0 0 4rem rgb(216, 253, 35);
+}
+
+#sec3 .card:hover {
+    background-color: rgb(216, 253, 35) !important;
+}
+
+#sec3 .card:hover * {
+    color: black !important;
+}
+
+#sec4 {
+    background-color: black;
+    padding-top: 5em;
+}
+
+#sec4 #por {
+    color: rgb(216, 253, 35);
+    font-weight: bold;
+}
+
+#sec4 .card:hover {
+    border: 2px solid rgb(216, 253, 35);
+}
+
+#sec4 .card a {
+    text-decoration: none;
+    background-color: rgb(216, 253, 35);
+    border: 2px solid rgb(216, 253, 35);
+    color: black;
+    padding: 0.5em 1.3em;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+#sec4 .card a:hover {
+    background-color: black;
+    color: rgb(216, 253, 35);
+}
+
+#sec5 {
+    background-color: black;
+    padding-top: 10em;
+    padding-bottom: 1em;
+}
+
+#sec5 #con {
+    color: rgb(216, 253, 35);
+    font-weight: bold;
+}
+
+#sec5 .cont {
+    width: 50em;
+}
+
+#sec5 form {
+    background-color: rgb(216, 253, 35);
+    padding: 3em 4em;
+    margin-top: 3em;
+    border-radius: 5px;
+}
+
+#sec5 form input,
+textarea {
+    border: 2px solid lightslategray;
+    margin: 1em auto;
+}
+
+.send {
+    background-color: black;
+    border: 2px solid black;
+    border-radius: 3px;
+    color: white;
+    padding: 0.3em 1em;
+    margin-top: 3em;
+}
+
+.send:hover {
+    background-color: rgb(216, 253, 35);
+    color: black;
+}
+
+#sec5 .fa-brands {
+    color: rgb(216, 253, 35);
+    font-size: 1.3em;
+    padding: 0.3em;
+}
